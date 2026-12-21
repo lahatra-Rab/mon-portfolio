@@ -11,27 +11,31 @@ html {
     scroll-behavior: smooth;
 }
 
-/* le corps de la page  */
+/* Le corps de la page */
 body {
     background: #0b192b;
     color: white;
 }
 
-/* la navigation */
+/* La navigation */
 header {
     width: 100%;
-    padding: 25px 8%;
-    background: #0b192b;
     position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background: #0b192b;
 }
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
+    padding: 25px 8%;
 }
 
-/* mon pseudo sur la navbar  */
+/* Mon pseudo sur la navbar */
 .pseudo {
     color: white;
     font-size: 27px;
@@ -43,7 +47,7 @@ header {
     color: #00bfff;
 }
 
-/* style du liens de navigation */
+/* Style des liens de navigation */
 .liens_nav {
     display: flex;
     list-style: none;
@@ -63,11 +67,10 @@ header {
     font-weight: bold;
 }
 
-
 /* ACCUEIL */
 .accueil {
-    min-height: 85vh;
-    padding: 50px 8%;
+    min-height: 100vh;
+    padding: 120px 8% 50px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -80,25 +83,27 @@ header {
     font-weight: 600;
     font-family: Arial, Helvetica, sans-serif;
 }
-/* salutation  */
+
+/* Salutation */
 .accueil-content h3 {
     font-size: 23px;
     margin-bottom: 10px;
 }
-/* mon nom */
+
+/* Mon nom */
 .accueil-content h1 {
     font-size: 45px;
     color: #6bdaff;
     margin-bottom: 12px;
 }
-/* intro sur moi  */
+
+/* Introduction */
 .accueil-content p {
     font-size: 16px;
     line-height: 1.8;
     color: #c3cedb;
     margin-bottom: 30px;
 }
-
 
 /* RESEAUX SOCIAUX */
 .social-links {
@@ -118,7 +123,7 @@ header {
     color: #00bfff;
     font-size: 20px;
     text-decoration: none;
-    transition: 0.1s;
+    transition: 0.3s;
 }
 
 .social-links a:hover {
@@ -127,8 +132,7 @@ header {
     transform: translateY(-3px);
 }
 
-
-/* bouton contacter*/
+/* Bouton contacter */
 .btn {
     display: inline-block;
     padding: 13px 30px;
@@ -145,7 +149,6 @@ header {
     transform: translateY(-3px);
     color: #0b192b;
 }
-
 
 /* PHOTO A DROITE */
 .accueil-image {
@@ -169,7 +172,6 @@ header {
     object-fit: cover;
 }
 
-
 /* AUTRES SECTIONS */
 .placeholder {
     min-height: 50vh;
@@ -183,7 +185,6 @@ header {
     margin-bottom: 20px;
 }
 
-
 /* RESPONSIVE : TELEPHONE */
 @media (max-width: 850px) {
 
@@ -192,7 +193,7 @@ header {
         gap: 25px;
     }
 
-    .nav-links {
+    .liens_nav {
         gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
