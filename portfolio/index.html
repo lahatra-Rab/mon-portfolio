@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="./Style/index.css">
     <link rel="stylesheet" href="./Style/style_form.css">
     <link rel="stylesheet" href="./Style/skills.css">
+    <link rel="stylesheet" href="./Style/burger.css">
 
     <!-- Bibliothèque des logos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -18,6 +19,12 @@
     <header>
         <nav class="navbar">
             <a href="#accueil" class="pseudo">Lahatra-<span>Rab.</span></a>
+
+            <!-- bouton menu burger -->
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
             <!-- les liens -->
             <ul class="liens_nav">
                 <li><a href="#accueil" class="active">Accueil</a></li>
@@ -211,6 +218,8 @@
 
     </section>
 
+    <!-- l'annimation du menu burger     -->
+    <script src="./javascript/burger.js"></script>
 </body>
 
 </html>
