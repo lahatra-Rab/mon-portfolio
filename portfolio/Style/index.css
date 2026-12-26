@@ -5,6 +5,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
+    /* border: none; */
 }
 
 html {
@@ -15,6 +16,7 @@ html {
 body {
     background: #0b192b;
     color: white;
+    /* border: none; */
 }
 
 /* La navigation */
@@ -68,7 +70,7 @@ header {
 }
 
 /* ACCUEIL */
-.accueil {
+#accueil {
     min-height: 100vh;
     padding: 120px 8% 50px;
     display: flex;
@@ -199,7 +201,7 @@ header {
         justify-content: center;
     }
 
-    .accueil {
+    #accueil {
         flex-direction: column-reverse;
         text-align: center;
     }

@@ -1,0 +1,152 @@
+/* ==========================
+   SECTION SKILLS
+========================== */
+
+#skills {
+    width: 100%;
+    min-height: 80vh;
+    padding: 100px 8%;
+    background: #0b192b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Titre principal */
+#skill h1 {
+    font-size: 2.5rem;
+    color: #00bfff;
+    text-align: center;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Conteneur */
+.skill_box {
+    width: 100%;
+    /* max-width: 500px; */
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Les deux boites */
+.box{
+    flex: 1;
+    padding: 35px;
+    background: #142940;
+    border: 1px solid rgba(0, 191, 255, 0.3);
+    border-radius: 15px;
+    transition: 0.2s ease;
+}
+
+
+/* Effet au survol */
+.box:hover{
+    transform: translateY(-5px);
+    border-color: #00bfff;
+    box-shadow: 0 8px 25px rgba(0, 191, 255, 0.12);
+}
+
+/* Titres des cartes */
+.type{
+    color: #00bfff;
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid rgba(0, 191, 255, 0.4);
+}
+
+/* Listes */
+.box ul {
+    padding-left: 25px;
+}
+
+/* Éléments de la liste */
+.box li {
+    list-style: disc;
+    padding: 8px 0;
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+    color: #e5edf5;
+    transition: 0.3s ease;
+    list-style: none;
+}
+
+/* Couleur des puces */
+/* .box_1 li::marker,
+.box_2 li::marker {
+    color: #00bfff;
+    font-size: 1.2rem;
+} */
+
+/* Survol du texte */
+/* .box_1 li:hover,
+.box_2 li:hover {
+    color: #00bfff;
+    transform: translateX(5px);
+} */
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+
+    #skills {
+        padding: 80px 6%;
+    }
+
+    #skills h1 {
+        font-size: 2.1rem;
+    }
+
+    .skill_box {
+        gap: 20px;
+    }
+
+    .box{
+        padding: 25px;
+        width: 200px;
+    }
+
+    .type {
+        font-size: 1.2rem;
+    }
+}
+
+/* Téléphones */
+@media screen and (max-width: 600px) {
+
+    #skills {
+        padding: 65px 6%;
+    }
+
+    #skills h1 {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+    }
+
+    .skill_box {
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .box{
+        width: 200px;
+        padding: 25px 20px;
+    }
+
+    .type {
+        font-size: 1.15rem;
+    }
+
+    .box li {
+        font-size: 0.95rem;
+    }
+}
